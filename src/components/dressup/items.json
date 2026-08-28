@@ -1,0 +1,234 @@
+{
+ "dress": [
+  {
+   "id": 0,
+   "name": "Structured Wrap",
+   "src": "/dressup/dress/dress_0.png",
+   "w": 113,
+   "h": 206
+  },
+  {
+   "id": 2,
+   "name": "Sapphire Flare",
+   "src": "/dressup/dress/dress_2.png",
+   "w": 127,
+   "h": 202
+  },
+  {
+   "id": 5,
+   "name": "Sand Utility",
+   "src": "/dressup/dress/dress_5.png",
+   "w": 158,
+   "h": 192
+  },
+  {
+   "id": 6,
+   "name": "Square Dot",
+   "src": "/dressup/dress/dress_6.png",
+   "w": 119,
+   "h": 174
+  },
+  {
+   "id": 8,
+   "name": "Burgundy Lace",
+   "src": "/dressup/dress/dress_8.png",
+   "w": 108,
+   "h": 181
+  }
+ ],
+ "hair": [
+  {
+   "id": 0,
+   "name": "Bob",
+   "src": "/dressup/hair/hair_0.png",
+   "w": 177,
+   "h": 215
+  },
+  {
+   "id": 1,
+   "name": "Bob Parted",
+   "src": "/dressup/hair/hair_1.png",
+   "w": 181,
+   "h": 204
+  },
+  {
+   "id": 2,
+   "name": "Long Wavy",
+   "src": "/dressup/hair/hair_2.png",
+   "w": 191,
+   "h": 265
+  },
+  {
+   "id": 3,
+   "name": "Pixie Spiky",
+   "src": "/dressup/hair/hair_3.png",
+   "w": 186,
+   "h": 183
+  },
+  {
+   "id": 4,
+   "name": "Curly Shoulder",
+   "src": "/dressup/hair/hair_4.png",
+   "w": 203,
+   "h": 208
+  },
+  {
+   "id": 5,
+   "name": "Short Spiky",
+   "src": "/dressup/hair/hair_5.png",
+   "w": 184,
+   "h": 159
+  },
+  {
+   "id": 6,
+   "name": "Twin Braids",
+   "src": "/dressup/hair/hair_6.png",
+   "w": 160,
+   "h": 271
+  },
+  {
+   "id": 7,
+   "name": "Side Sweep",
+   "src": "/dressup/hair/hair_7.png",
+   "w": 170,
+   "h": 234
+  },
+  {
+   "id": 8,
+   "name": "Curly Afro",
+   "src": "/dressup/hair/hair_8.png",
+   "w": 204,
+   "h": 207
+  }
+ ],
+ "necklace": [
+  {
+   "id": 0,
+   "name": "Gold Coins",
+   "src": "/dressup/necklace/necklace_0.png",
+   "w": 196,
+   "h": 235
+  },
+  {
+   "id": 1,
+   "name": "Sapphire Drop",
+   "src": "/dressup/necklace/necklace_1.png",
+   "w": 151,
+   "h": 223
+  },
+  {
+   "id": 2,
+   "name": "Pearl Collar",
+   "src": "/dressup/necklace/necklace_2.png",
+   "w": 196,
+   "h": 201
+  },
+  {
+   "id": 3,
+   "name": "Beaded Multi",
+   "src": "/dressup/necklace/necklace_3.png",
+   "w": 198,
+   "h": 167
+  },
+  {
+   "id": 4,
+   "name": "Diamond Teardrop",
+   "src": "/dressup/necklace/necklace_4.png",
+   "w": 170,
+   "h": 208
+  },
+  {
+   "id": 5,
+   "name": "Velvet Moon",
+   "src": "/dressup/necklace/necklace_5.png",
+   "w": 148,
+   "h": 146
+  },
+  {
+   "id": 6,
+   "name": "Chunky Gems",
+   "src": "/dressup/necklace/necklace_6.png",
+   "w": 197,
+   "h": 204
+  },
+  {
+   "id": 7,
+   "name": "Diamond Lattice",
+   "src": "/dressup/necklace/necklace_7.png",
+   "w": 185,
+   "h": 217
+  },
+  {
+   "id": 8,
+   "name": "Gold Locket",
+   "src": "/dressup/necklace/necklace_8.png",
+   "w": 169,
+   "h": 268
+  }
+ ],
+ "bag": [
+  {
+   "id": 0,
+   "name": "Quilted Black",
+   "src": "/dressup/bag/bag_0.png",
+   "w": 187,
+   "h": 147
+  },
+  {
+   "id": 1,
+   "name": "Red Tote",
+   "src": "/dressup/bag/bag_1.png",
+   "w": 171,
+   "h": 214
+  },
+  {
+   "id": 2,
+   "name": "Navy Birkin",
+   "src": "/dressup/bag/bag_2.png",
+   "w": 195,
+   "h": 214
+  },
+  {
+   "id": 3,
+   "name": "Emerald Clutch",
+   "src": "/dressup/bag/bag_3.png",
+   "w": 181,
+   "h": 129
+  },
+  {
+   "id": 4,
+   "name": "White Box",
+   "src": "/dressup/bag/bag_4.png",
+   "w": 177,
+   "h": 143
+  },
+  {
+   "id": 5,
+   "name": "Jewelled Mini",
+   "src": "/dressup/bag/bag_5.png",
+   "w": 174,
+   "h": 136
+  },
+  {
+   "id": 6,
+   "name": "Camel Hobo",
+   "src": "/dressup/bag/bag_6.png",
+   "w": 199,
+   "h": 251
+  },
+  {
+   "id": 7,
+   "name": "Gold Clutch",
+   "src": "/dressup/bag/bag_7.png",
+   "w": 188,
+   "h": 133
+  },
+  {
+   "id": 8,
+   "name": "Pearl Bag",
+   "src": "/dressup/bag/bag_8.png",
+   "w": 186,
+   "h": 159
+  }
+ ]
+}

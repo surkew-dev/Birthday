@@ -1,0 +1,24 @@
+Files changed in this round. No image assets changed this time — just these
+two. Drop them in at the same paths, overwriting the existing ones.
+
+- src/components/game/Level7.tsx
+    THE BIG FIX: the whole level was being positioned relative to the raw
+    browser viewport, which is fine on a phone but stretched everything
+    badly on a wide desktop window (that's why the name and character
+    looked huge/misplaced in your screenshot). Fixed by wrapping the whole
+    level in a fixed 9:16 "frame" (same trick the fashion game and Kurdish
+    Crush already use) — the name, dots, and character are now positioned
+    relative to that frame, not the raw window, so they stay correctly
+    sized and placed no matter the browser width. The character is fully
+    visible within the frame now instead of clipping off the edge.
+
+    Also: the leftover space around the frame on wide screens is no longer
+    blank — it's now a dimmed, blurred version of the same background,
+    so it reads as an intentional backdrop instead of empty space.
+
+- src/lib/useSound.ts
+    Gunshot sound rebuilt from scratch using actual noise synthesis (a
+    filtered white-noise "crack" + a filtered white-noise "boom" + a
+    sub-bass thump) instead of plain musical tones — this is what makes
+    it sound like a gunshot instead of a beep. Also came out noticeably
+    louder.

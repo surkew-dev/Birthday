@@ -1,0 +1,458 @@
+{
+ "canvas": {
+  "w": 560,
+  "h": 1120
+ },
+ "levels": {
+  "1": {
+   "title": "Cafe Date",
+   "dresses": [
+    {
+     "name": "Burgundian Lace",
+     "src": "/wardrobe/dress1/Burgundian Lace.png"
+    },
+    {
+     "name": "Cherry Blossom",
+     "src": "/wardrobe/dress1/Cherry Blossom.png"
+    },
+    {
+     "name": "Chic & Contemporary",
+     "src": "/wardrobe/dress1/Chic & Contemporary.png"
+    },
+    {
+     "name": "Collared Noir",
+     "src": "/wardrobe/dress1/Collared Noir.png"
+    },
+    {
+     "name": "Country Chic",
+     "src": "/wardrobe/dress1/Country Chic.png"
+    },
+    {
+     "name": "Cream Knit",
+     "src": "/wardrobe/dress1/Cream Knit.png"
+    },
+    {
+     "name": "Daisy Sun",
+     "src": "/wardrobe/dress1/Daisy Sun.png"
+    },
+    {
+     "name": "Evening Cafe",
+     "src": "/wardrobe/dress1/Evening Cafe.png"
+    },
+    {
+     "name": "Modern Minimalist",
+     "src": "/wardrobe/dress1/Modern Minimalist.png"
+    },
+    {
+     "name": "Nautical Chic",
+     "src": "/wardrobe/dress1/Nautical Chic.png"
+    },
+    {
+     "name": "Parisian Casual",
+     "src": "/wardrobe/dress1/Parisian Casual.png"
+    },
+    {
+     "name": "Pleated Rose",
+     "src": "/wardrobe/dress1/Pleated Rose.png"
+    },
+    {
+     "name": "Retro Polka",
+     "src": "/wardrobe/dress1/Retro Polka.png"
+    },
+    {
+     "name": "Sapphire Flare",
+     "src": "/wardrobe/dress1/Sapphire Flare.png"
+    },
+    {
+     "name": "Soft & Elegant",
+     "src": "/wardrobe/dress1/Soft & Elegant.png"
+    },
+    {
+     "name": "Square Dot",
+     "src": "/wardrobe/dress1/Square Dot.png"
+    },
+    {
+     "name": "Tiered Peach",
+     "src": "/wardrobe/dress1/Tiered Peach.png"
+    },
+    {
+     "name": "Velvet Emerald",
+     "src": "/wardrobe/dress1/Velvet Emerald.png"
+    },
+    {
+     "name": "Vibrant & Playful",
+     "src": "/wardrobe/dress1/Vibrant & Playful.png"
+    },
+    {
+     "name": "Vintage Inspire",
+     "src": "/wardrobe/dress1/Vintage Inspire.png"
+    }
+   ]
+  },
+  "2": {
+   "title": "Kurdish Tradition",
+   "dresses": [
+    {
+     "name": "Ardalani Gold Coin Cascade",
+     "src": "/wardrobe/dress2/Ardalani Gold Coin Cascade.png"
+    },
+    {
+     "name": "Ardalani Multi-Fabric Layerin",
+     "src": "/wardrobe/dress2/Ardalani Multi-Fabric Layerin.png"
+    },
+    {
+     "name": "Ardalani Multi-Fabric Layering",
+     "src": "/wardrobe/dress2/Ardalani Multi-Fabric Layering.png"
+    },
+    {
+     "name": "Ardalani Multi-Fabric Layeringg",
+     "src": "/wardrobe/dress2/Ardalani Multi-Fabric Layeringg.png"
+    },
+    {
+     "name": "Botan Beaded Sheer with Tassels",
+     "src": "/wardrobe/dress2/Botan Beaded Sheer with Tassels.png"
+    },
+    {
+     "name": "Botan Beaded Sheer with Tasselss",
+     "src": "/wardrobe/dress2/Botan Beaded Sheer with Tasselss.png"
+    },
+    {
+     "name": "Botan Red & Gold Silk",
+     "src": "/wardrobe/dress2/Botan Red & Gold Silk.png"
+    },
+    {
+     "name": "Embroidered Tulle over Sequins",
+     "src": "/wardrobe/dress2/Embroidered Tulle over Sequins.png"
+    },
+    {
+     "name": "Erbil Pleated Sheer & Coin",
+     "src": "/wardrobe/dress2/Erbil Pleated Sheer & Coin.png"
+    },
+    {
+     "name": "Hawleri Amethyst & Green Lapis",
+     "src": "/wardrobe/dress2/Hawleri Amethyst & Green Lapis.png"
+    },
+    {
+     "name": "Hawleri Copper Brocade",
+     "src": "/wardrobe/dress2/Hawleri Copper Brocade.png"
+    },
+    {
+     "name": "Hawleri Coral & Green Lapis",
+     "src": "/wardrobe/dress2/Hawleri Coral & Green Lapis.png"
+    },
+    {
+     "name": "Hawleri Gold Coin Vest",
+     "src": "/wardrobe/dress2/Hawleri Gold Coin Vest.png"
+    },
+    {
+     "name": "Hawleri Jade & Topaz Patchwork",
+     "src": "/wardrobe/dress2/Hawleri Jade & Topaz Patchwork.png"
+    },
+    {
+     "name": "Jaf Silver Sequin with Pearl Accents",
+     "src": "/wardrobe/dress2/Jaf Silver Sequin with Pearl Accents.png"
+    },
+    {
+     "name": "Khorasani Tulle & Bow",
+     "src": "/wardrobe/dress2/Khorasani Tulle & Bow.png"
+    },
+    {
+     "name": "Kirmashani Scalloped Brocade",
+     "src": "/wardrobe/dress2/Kirmashani Scalloped Brocade.png"
+    },
+    {
+     "name": "Luri Pearl & Blue Rose",
+     "src": "/wardrobe/dress2/Luri Pearl & Blue Rose.png"
+    },
+    {
+     "name": "Luri Pearl & Blue Rosee",
+     "src": "/wardrobe/dress2/Luri Pearl & Blue Rosee.png"
+    },
+    {
+     "name": "Mukriyan Sequin Net & Tassels",
+     "src": "/wardrobe/dress2/Mukriyan Sequin Net & Tassels.png"
+    },
+    {
+     "name": "Sanandaj Saffron Lace",
+     "src": "/wardrobe/dress2/Sanandaj Saffron Lace.png"
+    },
+    {
+     "name": "Shahmaran Serpent Motif Kras",
+     "src": "/wardrobe/dress2/Shahmaran Serpent Motif Kras.png"
+    },
+    {
+     "name": "Sorani Citrine Brocade",
+     "src": "/wardrobe/dress2/Sorani Citrine Brocade.png"
+    },
+    {
+     "name": "Sorani Embroidered Tulle over Satin",
+     "src": "/wardrobe/dress2/Sorani Embroidered Tulle over Satin.png"
+    },
+    {
+     "name": "Sorani Embroidered Tulle over Satinn",
+     "src": "/wardrobe/dress2/Sorani Embroidered Tulle over Satinn.png"
+    },
+    {
+     "name": "Sorani Pink Satin",
+     "src": "/wardrobe/dress2/Sorani Pink Satin.png"
+    },
+    {
+     "name": "Sorani Ruby Velvet",
+     "src": "/wardrobe/dress2/Sorani Ruby Velvet.png"
+    },
+    {
+     "name": "Sorani Saffron Sheer Gown",
+     "src": "/wardrobe/dress2/Sorani Saffron Sheer Gown.png"
+    },
+    {
+     "name": "Sorani Velvet & Lace Draping",
+     "src": "/wardrobe/dress2/Sorani Velvet & Lace Draping.png"
+    },
+    {
+     "name": "Teal Mosaic",
+     "src": "/wardrobe/dress2/Teal Mosaic.png"
+    },
+    {
+     "name": "Zakho Bridal Amethyst",
+     "src": "/wardrobe/dress2/Zakho Bridal Amethyst.png"
+    },
+    {
+     "name": "Zakho Bridal Golden Gown",
+     "src": "/wardrobe/dress2/Zakho Bridal Golden Gown.png"
+    },
+    {
+     "name": "Zakho Kurmanji Amethyst",
+     "src": "/wardrobe/dress2/Zakho Kurmanji Amethyst.png"
+    },
+    {
+     "name": "Zakho Multi-Color Stripe",
+     "src": "/wardrobe/dress2/Zakho Multi-Color Stripe.png"
+    },
+    {
+     "name": "Zaza Metallic Brocade and Chiffon",
+     "src": "/wardrobe/dress2/Zaza Metallic Brocade and Chiffon.png"
+    },
+    {
+     "name": "Zaza Metallic Brocade and Chiffonn",
+     "src": "/wardrobe/dress2/Zaza Metallic Brocade and Chiffonn.png"
+    },
+    {
+     "name": "Zaza Metallic Brocade and Chiffonnn",
+     "src": "/wardrobe/dress2/Zaza Metallic Brocade and Chiffonnn.png"
+    },
+    {
+     "name": "helly luv",
+     "src": "/wardrobe/dress2/helly luv.png"
+    }
+   ]
+  },
+  "3": {
+   "title": "Level 3",
+   "dresses": [
+    {
+     "name": "Broderie Anglaise Sun Dress",
+     "src": "/wardrobe/dress3/Broderie Anglaise Sun Dress.png"
+    },
+    {
+     "name": "Chambray Shirt Dress",
+     "src": "/wardrobe/dress3/Chambray Shirt Dress.png"
+    },
+    {
+     "name": "Cozy Knit & Maxi",
+     "src": "/wardrobe/dress3/Cozy Knit & Maxi.png"
+    },
+    {
+     "name": "Embroidered Folk Dress",
+     "src": "/wardrobe/dress3/Embroidered Folk Dress.png"
+    },
+    {
+     "name": "Eyelet Jumpsuit",
+     "src": "/wardrobe/dress3/Eyelet Jumpsuit.png"
+    },
+    {
+     "name": "Floral Smock Dress",
+     "src": "/wardrobe/dress3/Floral Smock Dress.png"
+    },
+    {
+     "name": "Paisley Maxi",
+     "src": "/wardrobe/dress3/Paisley Maxi.png"
+    },
+    {
+     "name": "Patterned Blouse & Trousers",
+     "src": "/wardrobe/dress3/Patterned Blouse & Trousers.png"
+    },
+    {
+     "name": "Red Skirt & Stripes",
+     "src": "/wardrobe/dress3/Red Skirt & Stripes.png"
+    },
+    {
+     "name": "Retro Floral A-Line Dress",
+     "src": "/wardrobe/dress3/Retro Floral A-Line Dress.png"
+    },
+    {
+     "name": "Silk Blouse & Trousers",
+     "src": "/wardrobe/dress3/Silk Blouse & Trousers.png"
+    },
+    {
+     "name": "Striped Midi Dress",
+     "src": "/wardrobe/dress3/Striped Midi Dress.png"
+    },
+    {
+     "name": "Sunny Gingham",
+     "src": "/wardrobe/dress3/Sunny Gingham.png"
+    },
+    {
+     "name": "Tiered Ruffle Maxi Dress",
+     "src": "/wardrobe/dress3/Tiered Ruffle Maxi Dress.png"
+    },
+    {
+     "name": "bluee",
+     "src": "/wardrobe/dress3/bluee.png"
+    },
+    {
+     "name": "linin midi skirt",
+     "src": "/wardrobe/dress3/linin midi skirt.png"
+    }
+   ]
+  },
+  "4": {
+   "title": "Level 4",
+   "dresses": [
+    {
+     "name": "Abstract Print Halter Gown",
+     "src": "/wardrobe/dress4/Abstract Print Halter Gown.png"
+    },
+    {
+     "name": "Asymmetrical Ruffle Gown",
+     "src": "/wardrobe/dress4/Asymmetrical Ruffle Gown.png"
+    },
+    {
+     "name": "Bow-Accented Mini Jumpsuit",
+     "src": "/wardrobe/dress4/Bow-Accented Mini Jumpsuit.png"
+    },
+    {
+     "name": "Cut-Out Back Sheath Dress",
+     "src": "/wardrobe/dress4/Cut-Out Back Sheath Dress.png"
+    },
+    {
+     "name": "Deep V-NeckHalter Gown",
+     "src": "/wardrobe/dress4/Deep V-NeckHalter Gown.png"
+    },
+    {
+     "name": "Draped Satin Wrap Gown",
+     "src": "/wardrobe/dress4/Draped Satin Wrap Gown.png"
+    },
+    {
+     "name": "Emerald Velvet Wrap Dress",
+     "src": "/wardrobe/dress4/Emerald Velvet Wrap Dress.png"
+    },
+    {
+     "name": "Feathered Tulle Tiered Gown",
+     "src": "/wardrobe/dress4/Feathered Tulle Tiered Gown.png"
+    },
+    {
+     "name": "Midnight Blue Sequin Gown",
+     "src": "/wardrobe/dress4/Midnight Blue Sequin Gown.png"
+    },
+    {
+     "name": "Pleated Cape-Sleeve Jumpsuit",
+     "src": "/wardrobe/dress4/Pleated Cape-Sleeve Jumpsuit.png"
+    },
+    {
+     "name": "Ruffled Petal Hem Gown",
+     "src": "/wardrobe/dress4/Ruffled Petal Hem Gown.png"
+    },
+    {
+     "name": "Sequin-Trimmed Crepe Jumpsuit",
+     "src": "/wardrobe/dress4/Sequin-Trimmed Crepe Jumpsuit.png"
+    },
+    {
+     "name": "Tiered Chiffon Maxi Dress",
+     "src": "/wardrobe/dress4/Tiered Chiffon Maxi Dress.png"
+    }
+   ]
+  }
+ },
+ "hair": [
+  {
+   "name": "hair 1",
+   "src": "/wardrobe/hair/hair 1.png"
+  },
+  {
+   "name": "hair 10",
+   "src": "/wardrobe/hair/hair 10.png"
+  },
+  {
+   "name": "hair 11",
+   "src": "/wardrobe/hair/hair 11.png"
+  },
+  {
+   "name": "hair 12",
+   "src": "/wardrobe/hair/hair 12.png"
+  },
+  {
+   "name": "hair 13",
+   "src": "/wardrobe/hair/hair 13.png"
+  },
+  {
+   "name": "hair 14",
+   "src": "/wardrobe/hair/hair 14.png"
+  },
+  {
+   "name": "hair 15",
+   "src": "/wardrobe/hair/hair 15.png"
+  },
+  {
+   "name": "hair 16",
+   "src": "/wardrobe/hair/hair 16.png"
+  },
+  {
+   "name": "hair 17",
+   "src": "/wardrobe/hair/hair 17.png"
+  },
+  {
+   "name": "hair 18",
+   "src": "/wardrobe/hair/hair 18.png"
+  },
+  {
+   "name": "hair 19",
+   "src": "/wardrobe/hair/hair 19.png"
+  },
+  {
+   "name": "hair 2",
+   "src": "/wardrobe/hair/hair 2.png"
+  },
+  {
+   "name": "hair 20",
+   "src": "/wardrobe/hair/hair 20.png"
+  },
+  {
+   "name": "hair 3",
+   "src": "/wardrobe/hair/hair 3.png"
+  },
+  {
+   "name": "hair 4",
+   "src": "/wardrobe/hair/hair 4.png"
+  },
+  {
+   "name": "hair 5",
+   "src": "/wardrobe/hair/hair 5.png"
+  },
+  {
+   "name": "hair 6",
+   "src": "/wardrobe/hair/hair 6.png"
+  },
+  {
+   "name": "hair 7",
+   "src": "/wardrobe/hair/hair 7.png"
+  },
+  {
+   "name": "hair 8",
+   "src": "/wardrobe/hair/hair 8.png"
+  },
+  {
+   "name": "hair 9",
+   "src": "/wardrobe/hair/hair 9.png"
+  }
+ ]
+}
