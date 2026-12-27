@@ -262,7 +262,7 @@ export function Level3({ onComplete }: { onComplete: () => void }) {
             <div className="flex flex-col items-center gap-4">
               <Girl className="h-[24vh] w-auto" sparkle />
               <SpeechBubble>
-                You found every flower in the garden , just like you found your way into my heart. 🌹 Erivan.
+                You found every flower in the garden , just like you found your way into my heart. 🌹 [name].
               </SpeechBubble>
               <PixelButton onClick={onComplete}>Next ▸</PixelButton>
             </div>

@@ -87,7 +87,7 @@ export function Level4({ onComplete }: { onComplete: () => void }) {
           {/* Title bar */}
           <div className="mb-[6px] flex items-center justify-between bg-[var(--win-bar)] px-2 py-1">
             <span className="text-[0.4rem] text-[var(--win-bar-ink)] sm:text-[0.45rem]">
-              song4erivan.mp4
+              song4name.mp4
             </span>
             <span className="flex gap-1">
               {["_", "□", "×"].map((g) => (

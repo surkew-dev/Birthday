@@ -108,9 +108,9 @@ type Phase = "ready" | "flying" | "arriving" | "letter" | "dead";
 type Gate = { x: number; gapY: number; passed: boolean; swap: boolean; topKey: string; botKey: string };
 
 const LETTERS = [
-  "Happy Birthday, Erivan! You make every ordinary day feel like something worth remembering. I hope this year brings you every single thing you have been quietly hoping for.",
-  "To Erivan — from Hewler to Zakho, across every mountain in between, this little pigeon carried one message: you are loved, today and every day. Happy Birthday.",
-  "Happy Birthday to you, Erivan. Thank you for your kindness, your laughter, and the way you make everything around you brighter. Here is to a year as wonderful as you are.",
+  "Happy Birthday, [name]! You make every ordinary day feel like something worth remembering. I hope this year brings you every single thing you have been quietly hoping for.",
+  "To [name] — from Hewler to Zakho, across every mountain in between, this little pigeon carried one message: you are loved, today and every day. Happy Birthday.",
+  "Happy Birthday to you, [name]. Thank you for your kindness, your laughter, and the way you make everything around you brighter. Here is to a year as wonderful as you are.",
 ];
 
 export function Level8({ onComplete }: { onComplete: () => void }) {

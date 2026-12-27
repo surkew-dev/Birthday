@@ -120,7 +120,7 @@ export async function downloadLookPhoto(level: number, selections: Selections) {
   ctx.font = "18px ui-monospace, monospace";
   ctx.fillText([dress?.name, hair?.name].filter(Boolean).join("  ·  "), W / 2, H - 26);
 
-  const name = `erivan-level-${level}-look.png`;
+  const name = `name-level-${level}-look.png`;
 
   /**
    * Saving reliably across browsers takes three routes.

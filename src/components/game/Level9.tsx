@@ -3,18 +3,16 @@ import { Screen, PixelButton } from "@/components/game/ui";
 import { BlinkingStars } from "@/components/pixel/Scenery";
 import { sfx } from "@/lib/useSound";
 
-
 const LETTER_DOTS: Record<string, [number, number][]> = {
-  E: [[2, 0], [0, 0], [0, 2], [1, 2], [0, 4], [2, 4]],
-  R: [[0, 4], [0, 0], [2, 0], [2, 2], [0, 2], [2, 4]],
-  I: [ [1, 0], [1, 4],],
-  V: [[0, 0], [1, 4], [2, 0]],
-  A: [[0, 4], [1, 0], [2, 4], [2, 2], [0, 2]],
   N: [[0, 4], [0, 0], [2, 4], [2, 0]],
+  A: [[0, 4], [1, 0], [2, 4], [2, 2], [0, 2]],
+  M: [[0, 4], [0, 0], [1, 2], [2, 0], [2, 4]],
+  E: [[2, 0], [0, 0], [0, 2], [1, 2], [0, 4], [2, 4]],
 };
 
-const NAME = ["E", "R", "I", "V", "A", "N"];
+const NAME = ["N", "A", "M", "E"];
 const LETTER_W = 11.5, LETTER_GAP = 2.7, LETTER_H = 26, TOP_Y = 10;
+
 
 type Dot = { x: number; y: number; letterKey: string };
 
@@ -248,7 +246,7 @@ export function Level9({ onComplete }: { onComplete: () => void }) {
               className="animate-name-reveal text-center text-[1.6rem] text-[var(--gold)] sm:text-[2.4rem]"
               style={{ textShadow: "0 0 18px rgba(242,215,120,0.6), 3px 3px 0 rgba(0,0,0,0.5)" }}
             >
-              ERIVAN
+              [name]
             </div>
             <p className="max-w-[26rem] px-2 text-center text-[0.55rem] leading-[2] text-[var(--panel-ink)] sm:text-[0.7rem]">
               Written in fire, across the mountains, for you. 💛

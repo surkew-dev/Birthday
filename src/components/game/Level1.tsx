@@ -234,7 +234,7 @@ export function Level1({ onComplete }: { onComplete: () => void }) {
               <Girl className="h-[27vh] w-auto max-w-[38vw] object-contain" sparkle />
             </div>
             <SpeechBubble>
-              I&apos;d cross a thousand bridges just to find you, Erivan. 🌹
+              I&apos;d cross a thousand bridges just to find you, [name]. 🌹
             </SpeechBubble>
             <PixelButton onClick={onComplete}>Next ▸</PixelButton>
           </div>

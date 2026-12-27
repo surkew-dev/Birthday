@@ -18,9 +18,9 @@ import { TitleCard } from "@/components/game/ui";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Happy Birthday, Erivan" },
-      { name: "description", content: "A dreamy pixel-art birthday game for Erivan." },
-      { property: "og:title", content: "Happy Birthday, Erivan 💕" },
+      { title: "Happy Birthday, [name]" },
+      { name: "description", content: "A dreamy pixel-art birthday game for [name]." },
+      { property: "og:title", content: "Happy Birthday, [name] 💕" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -68,7 +68,7 @@ function Game() {
 
   return (
     <main className="fixed inset-0 h-screen w-screen overflow-hidden bg-black">
-      <h1 className="sr-only">Happy Birthday, Erivan - Here is a little gift</h1>
+      <h1 className="sr-only">Happy Birthday, [name] - Here is a little gift</h1>
 
       {stage === "title"   && <TitleScreen onStart={() => go("l1")} />}
       {stage === "l1"      && <Level1 onComplete={() => go("l2")} />}

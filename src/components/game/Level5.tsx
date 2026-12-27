@@ -318,7 +318,7 @@ export function Level5({ onComplete }: { onComplete: () => void }) {
           <span style={{
             fontFamily: "'Press Start 2P', monospace",
             fontSize: "min(1.3vw, 6px)", color: "var(--gold)",
-          }}>Erivan's Joy</span>
+          }}>[name]'s Joy</span>
           {Array.from({ length: GOAL_FILLS }, (_, i) => (
             <span key={i} style={{
               fontSize: "min(2.2vw, 11px)",

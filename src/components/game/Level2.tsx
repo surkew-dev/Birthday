@@ -870,7 +870,7 @@ export function Level2({ onComplete }: { onComplete: () => void }) {
             <Girl className="h-[24vh] w-auto max-w-[38vw] object-contain" sparkle />
           </div>
           <SpeechBubble>
-            I drove all the way from Erbil to Zakho just to give you this rose. 🌹 Happy Birthday, Erivan.
+            I drove all the way from Erbil to Zakho just to give you this rose. 🌹 Happy Birthday, [name].
           </SpeechBubble>
           {handover && <PixelButton onClick={onComplete}>Next ▸</PixelButton>}
         </div>

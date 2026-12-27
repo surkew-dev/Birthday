@@ -17,7 +17,7 @@ export function TitleScreen({ onStart }: { onStart: () => void }) {
 
       <div className="absolute inset-0 flex flex-col items-center justify-center gap-5 px-4">
         <h1 className="text-center text-[0.7rem] leading-[2] text-[var(--gold)] drop-shadow-[0_2px_0_var(--ink-deep)] sm:text-[1.3rem]">
-          Happy Birthday, Erivan! 💕
+          Happy Birthday, [name]! 💕
         </h1>
         <p className="text-center text-[0.45rem] leading-[2] text-[var(--heart)] sm:text-[0.6rem]">
           Press Start to begin your happiest birthday adventure yet 🌟🎁<br />
